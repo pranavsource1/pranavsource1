@@ -123,7 +123,7 @@
   <rect x="248" y="110" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 0.288s both;" />
   <rect x="248" y="126" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 0.291s both;" />
   <rect x="264" y="30" width="13" height="13" rx="2" ry="2" fill="#0e4429" style="animation: popIn 0.25s ease 0.294s both;" />
-  <rect x="264" y="46" width="13" height="13" rx="2" ry="2" fill="#0e4429" style="animation: popIn 0.25s ease 0.297s both;" />
+  <rect x="264" y="46" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 0.297s both;" />
   <rect x="264" y="62" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 0.300s both;" />
   <rect x="264" y="78" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 0.303s both;" />
   <rect x="264" y="94" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 0.306s both;" />
@@ -134,8 +134,8 @@
   <rect x="280" y="62" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 0.321s both;" />
   <rect x="280" y="78" width="13" height="13" rx="2" ry="2" fill="#26a641" style="animation: popIn 0.25s ease 0.324s both;" />
   <rect x="280" y="94" width="13" height="13" rx="2" ry="2" fill="#39d353" style="animation: popIn 0.25s ease 0.327s both;" />
-  <rect x="280" y="110" width="13" height="13" rx="2" ry="2" fill="#0e4429" style="animation: popIn 0.25s ease 0.330s both;" />
-  <rect x="280" y="126" width="13" height="13" rx="2" ry="2" fill="#0e4429" style="animation: popIn 0.25s ease 0.333s both;" />
+  <rect x="280" y="110" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 0.330s both;" />
+  <rect x="280" y="126" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 0.333s both;" />
   <rect x="296" y="30" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 0.336s both;" />
   <rect x="296" y="46" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 0.339s both;" />
   <rect x="296" y="62" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 0.342s both;" />
@@ -394,6 +394,7 @@
   <rect x="872" y="78" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 1.101s both;" />
   <rect x="872" y="94" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 1.104s both;" />
   <rect x="872" y="110" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 1.107s both;" />
+  <rect x="872" y="126" width="13" height="13" rx="2" ry="2" fill="#161b22" style="animation: popIn 0.25s ease 1.110s both;" />
   <text x="768" y="157" font-family="'Segoe UI', sans-serif" font-size="10" fill="#848d97">Less</text>
   <rect x="798" y="147" width="13" height="13" rx="2" ry="2" fill="#161b22" />
   <rect x="813" y="147" width="13" height="13" rx="2" ry="2" fill="#0e4429" />
